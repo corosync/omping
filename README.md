@@ -19,7 +19,7 @@ $ yum install omping
 #### Source code
 For stable version, use https://github.com/corosync/omping/releases/download/0.0.4/omping-0.0.4.tar.gz. For newest git, use
 ```
-$ git clone git://github.com/corosync/omping.git
+$ git clone https://github.com/corosync/omping.git
 $ cd omping
 $ make
 ```
